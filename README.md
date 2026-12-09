@@ -4,4 +4,6 @@ I'm a Master's of Marine Biology Student at James Cook University ! I'm original
 
 To my core, I'm passionate about animals - keeping them safe and conserving the wildness of their home! My professional interests lie in marine megafauna conservation, animal behaviour, wildlife rescue and rehabilitation, and research that actively contributes to ecosystem protections🐋🐢
 
+Throughout **MB5370: Techniques in Marine Biology 1**, I've been developing my technical skills in RStudio, ArcGIS Pro, and Google Earth Engine, and applying them to environmental data analysis. I'm particularly interested in using these skills for satellite telemetry and spatial analysis of marine megafauna to better understand behaviour, habitat use, and site fidelity, and how this information can inform conservation and management decisions.
+
 When I'm not at uni, you'll find me in the ocean 🫧, painting 🎨, getting involved in wildlife conservation🦘🤎✨
